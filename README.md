@@ -1,8 +1,8 @@
 # Best AI Shorts Formula — Lock Hook, Caption & Retention
 
-[![Competition](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703.svg)](https://make.fun/competitions/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
-[![Rank](https://make.fun/badge/Wanxt27/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703-entry/rank.svg)](https://make.fun/competitions/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
-[![Reward](https://make.fun/badge/Wanxt27/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703-entry/reward.svg)](https://make.fun/competitions/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
+[![make.fun · u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703.svg)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
+[![rank](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703/Wanxt27/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703-entry/rank.svg)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
+[![reward](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703/Wanxt27/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703-entry/reward.svg)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
 
 A compact, repeatable formula for AI Shorts — hook template, caption system,
 retention beat map and tool chain — applied beat by beat to the example Short
